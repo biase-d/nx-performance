@@ -9,6 +9,8 @@
       "targetFps": 30
     },
     "resolution": {
+      "maxResolution": "1440x810",
+      "minResolution": "1080x607",
       "resolutionType": "Dynamic"
     }
   },
@@ -19,6 +21,8 @@
       "targetFps": 30
     },
     "resolution": {
+      "maxResolution": "1152x648",
+      "minResolution": "864x486",
       "resolutionType": "Dynamic"
     }
   }
